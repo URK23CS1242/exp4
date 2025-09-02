@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Child Adoption Info</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Background Landing Section */
+    .landing {
+      background: url('https://media.newindianexpress.com/newindianexpress%2F2025-04-02%2Fq1olvu36%2FNew-Project-2025-04-02T162214.828.jpg?w=480&auto=format%2Ccompress&fit=max://images.unsplash.com/photo-1524504388940-b1c1722653e1') no-repeat center center/cover;
+      height: 100vh;
+      width: 100%;
+      position: relative;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 1000;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-title img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .logo-title h1 {
+      font-size: 22px;
+      color: #ffd369;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ffd369;
+    }
+
+    /* Login Form */
+    .login-box {
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.65);
+      padding: 35px;
+      border-radius: 15px;
+      width: 320px;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ffd369;
+    }
+
+    .login-box label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .login-box input:focus {
+      border: 2px solid #ffd369;
+      box-shadow: 0 0 8px #ffd369;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #ffd369;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background: #ffb347;
+    }
+
+    .signup-link {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .signup-link a {
+      color: #ffd369;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .signup-link a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 14px;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Landing Page Section -->
+  <div class="landing">
+    <!-- Navigation Bar -->
+    <div class="navbar">
+      <div class="logo-title">
+        <img src="https://cdn-icons-png.flaticon.com/512/3069/3069172.png" alt="Logo">
+        <h1>Online Child Adoption Info</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Adoption Process</a></li>
+        <li><a href="#">Success Stories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Login Form -->
+    <div class="login-box">
+      <h2>Login</h2>
+      <form>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter Username" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <div class="signup-link">
+        <p>New here? <a href="#">Sign Up</a></p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 Online Child Adoption Info | All Rights Reserved
+    </footer>
+  </div>
+</body>
+</html>
